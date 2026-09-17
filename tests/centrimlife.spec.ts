@@ -11,10 +11,9 @@ test('test', async ({ page }) => {
   await page.locator('#password').press('CapsLock');
   await page.locator('#password').fill('Meera@123#');
   await page.getByRole('button', { name: 'Log In' }).click();
-// Expand the parent menu first
-// Target the sidebar menu item precisely
-await page.locator('span.menu-title:has-text("Maintenance")').click();
-await page.goto('https://stage2.centrim.com.au/maintenance');
+
+  await page.locator('span.menu-title:has-text("Maintenance")').click();
+  await page.goto('https://stage2.centrim.com.au/maintenance');
 
   await page.locator('a.create-btn[data-title="Raise New Request"]').click();
   await page.getByRole('link', { name: 'Raise New Request' }).click();
@@ -29,5 +28,3 @@ await page.goto('https://stage2.centrim.com.au/maintenance');
   await page.getByRole('option', { name: 'admin assign' }).click();
   await page.getByRole('button', { name: 'Submit' }).click();
 });
-
-
