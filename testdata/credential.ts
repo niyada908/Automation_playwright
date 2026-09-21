@@ -7,6 +7,10 @@ export const credentials = {
     username: 'niyada890@ecaret.com',
     password: 'Melbourne852#',
   },
+  ukManager: {
+    username: 'sadmin',
+    password: 'Melbourne852#',
+  },
 } as const;
 
 export default credentials;
